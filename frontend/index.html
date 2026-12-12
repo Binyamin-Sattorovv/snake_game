@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Game</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="logo">
+                <span>🐍</span>
+                SNAKE
+            </div>
+
+            <div class="header-label">
+                CLASSIC ARCADE GAME
+            </div>
+        </header>
+
+        <section class="game-layout">
+
+            <div class="game-section">
+
+                <div class="game-info">
+
+                    <div class="info-box">
+                        <span>СЧЁТ</span>
+                        <strong id="score">0</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>РЕКОРД</span>
+                        <strong id="bestScore">0</strong>
+                    </div>
+
+                    <div class="info-box">
+                        <span>СКОРОСТЬ</span>
+                        <strong id="speed">1</strong>
+                    </div>
+
+                </div>
+
+                <div class="canvas-wrapper">
+
+                    <canvas
+                        id="gameCanvas"
+                        width="600"
+                        height="600">
+                    </canvas>
+
+                    <div id="overlay" class="overlay">
+
+                     </body>
+
+</html>   <h1 id="overlayTitle">
+                            SNAKE GAME
+                        </h1>
+
+                        <p id="overlayText">
+                            Готов начать игру?
+                        </p>
+
+                        <button id="startBtn">
+                            НАЧАТЬ ИГРУ
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="game-buttons">
+
+                    <button id="pauseBtn">
+                        ПАУЗА
+                    </button>
+
+                    <button id="restartBtn">
+                        ЗАНОВО
+                    </button>
+
+                </div>
+
+                <div class="mobile-controls">
+
+                    <button data-direction="UP">▲</button>
+
+                    <div class="horizontal-controls">
+                        <button data-direction="LEFT">◀</button>
+                        <button data-direction="DOWN">▼</button>
+                        <button data-direction="RIGHT">▶</button>
+                    </div>
+
+                </div>
+
+                <p class="instructions">
+                    Управление: стрелки клавиатуры или WASD
+                </p>
+
+            </div>
+
+            <aside class="sidebar">
+
+                <div class="card">
+
+                    <h2>🏆 Таблица рекордов</h2>
+
+                    <div id="leaderboard">
+                        <p>Загрузка...</p>
+                    </div>
+
+                </div>
+
+                <div class="card">
+
+                    <h2>🎮 Как играть?</h2>
+
+                    <p>
+                        Управляй змейкой и собирай еду.
+                        За каждую еду получаешь очки.
+                    </p>
+
+                    <p>
+                        Не сталкивайся со стенами
+                        и собственным телом!
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+        <footer>
+            Snake Game © 2026
+        </footer>
+
+    </main>
+
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
